@@ -56,7 +56,8 @@ public class CheesePizza extends Pizza {
 }
 ```
 
-```public class VeggiePizza extends Pizza {
+```java
+public class VeggiePizza extends Pizza {
 	public VeggiePizza() {
 		name = "Veggie Pizza";
 		dough = "Crust";
@@ -68,7 +69,8 @@ public class CheesePizza extends Pizza {
 		toppings.add("Sliced red pepper");
 		toppings.add("Sliced black olives");
 	}
-}```
+}
+```
 
 ``` java
 public class ClamPizza extends Pizza {
@@ -79,10 +81,12 @@ public class ClamPizza extends Pizza {
 		toppings.add("Clams");
 		toppings.add("Grated parmesan cheese");
 	}
-}```
+}
+
+```
 
 3. Create Factory to create different Pizzas
-```java
+``` java
 public class SimplePizzaFactory {
 
 	public Pizza createPizza(String type) {
