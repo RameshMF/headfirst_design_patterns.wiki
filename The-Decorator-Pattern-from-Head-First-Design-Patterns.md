@@ -37,7 +37,7 @@ Soy  $0.15
 
 Whip  $0.10
 ```
-Ordering System Class Diagram
+### Starbuzz Ordering System Class Diagram
 
 For example, if the customer wants a Dark Roast with Mocha and Whip, then we’ll:
 1. Take a DarkRoast object
@@ -120,7 +120,7 @@ public class Decaf extends Beverage {
 	}
 }
 ```
-Coding condiments
+### Coding condiments
 
 If you look back at the Decorator Pattern class diagram, you’ll see we’ve now written our abstract component (Beverage), we have our concrete components (HouseBlend), and we have our
 abstract decorator (CondimentDecorator). Now it’s time to implement the concrete decorators. Here’s Mocha:
@@ -233,11 +233,11 @@ public class StarbuzzCoffee {
 	}
 }
 ```
-Real World Decorators: Java I/O
+### Real World Decorators: Java I/O
 
 A large number of classes in the java.io package is... overwhelming. Don’t feel alone if you said “whoa” the first (and second and third) time you looked at this API. But now that you know the Decorator Pattern, the I/O classes should make more sense since the java.io package is largely based on Decorator. Here’s a typical set of objects that use decorators to add functionality to reading data from a file:
 
-Writing your own Java I/O Decorator
+### Writing your own Java I/O Decorator
 
 First, extend the FilterInputStream, the abstract decorator for all InputStreams.
 ```java
