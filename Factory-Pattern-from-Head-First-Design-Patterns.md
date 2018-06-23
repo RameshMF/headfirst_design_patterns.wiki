@@ -1,4 +1,4 @@
-In this post, we will learn simple Factory Pattern implementation with examples from Head First Design Patterns Book.
+In this post, we will learn **Factory Pattern** implementation with examples from Head First Design Patterns Book.
 
 Table of contents
 1. Overview
