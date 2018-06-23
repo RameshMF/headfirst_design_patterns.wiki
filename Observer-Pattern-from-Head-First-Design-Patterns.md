@@ -1,4 +1,13 @@
-In this post, we will learn the Observer Pattern with examples from Head First Design Patterns book.
+In this post, we will learn simple Observer Pattern implementation with examples from Head First Design Patterns Book.
+
+Table of contents
+1. Overview
+2. Class Diagram
+3. Implementation with example
+4. Conclusion (Source code on Github Repository)
+5. References
+
+## 1. Overview
 The Observer Design Pattern defined
 ```
 Defines a one-to-many dependency between objects so that when one object changes state,
@@ -15,7 +24,8 @@ Key points about observer pattern
 ```
 Strive for loosely coupled designs between objects that interact.
 ```
-
+## 2. Class Diagram
+## 3. Implementation with example
 Let's take examples from very well known Head First Design Patterns book.
 
 ## Designing the Weather Station using Oberver Pattern
@@ -255,7 +265,17 @@ Current conditions: 78.0F degrees and 90.0% humidity
 Avg/Max/Min temperature = 80.0/82.0/78.0
 Forecast: More of the same
 ```
-## Conclusion
+## 4. Conclusion
 In this post, we have learned what is Observer Pattern with examples from Head First Design Patterns book.
-Also we have solved and designed Weather Station problem using Observer Pattern.
-There is separate post of [Observer Design Pattern ](https://ramesh-java-design-patterns.blogspot.com/2017/12/observer-design-pattern.html) which explain class diagrams, examples and real world examples.
+Also, we have solved and designed Weather Station problem using Observer Pattern.
+There is a separate post of [Observer Design Pattern ](https://ramesh-java-design-patterns.blogspot.com/2017/12/observer-design-pattern.html) which explain class diagrams, examples and real-world examples.
+
+All the source code for this post available on [Github Repo](https://github.com/RameshMF/headfirst_design_patterns/tree/master/src/headfirst/observer). This is eclipse project so you can import into your workspace and play with it.
+
+There more examples available on Github Repository
+[https://github.com/RameshMF/headfirst_design_patterns/tree/master/src/headfirst/observer](https://github.com/RameshMF/headfirst_design_patterns/tree/master/src/headfirst/observer)
+
+## 5. Reference
+[Head First Design Patterns: A Brain-Friendly Guide](https://www.amazon.in/Head-First-Design-Patterns-Brain-Friendly/dp/9352132777/ref=pd_bxgy_14_img_2?_encoding=UTF8&pd_rd_i=9352132777&pd_rd_r=5b9ed25f-76a0-11e8-ac1f-09e5d7c78ec7&pd_rd_w=vKk33&pd_rd_wg=fil79&pf_rd_i=desktop-dp-sims&pf_rd_m=A1VBAL9TL5WCBF&pf_rd_p=1571559551194667389&pf_rd_r=VSYH5YCGQ4TP6ZTJ5MG4&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&psc=1&refRID=VSYH5YCGQ4TP6ZTJ5MG4)
+
+https://ramesh-java-design-patterns.blogspot.com/2017/12/observer-design-pattern.html
