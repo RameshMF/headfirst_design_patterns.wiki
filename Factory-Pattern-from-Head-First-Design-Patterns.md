@@ -1,4 +1,5 @@
 In this post, we will learn simple Factorn Pattern implmentation with examples from Head First Design Patterns Book.
+
 Table of contents
 1. Overview
 2. Class Diagram
@@ -13,14 +14,15 @@ The Factory Method Pattern defines an interface for creating an object, but lets
 which class to instantiate. Factory Method lets a class defer instantiation of subclasses.
 ```
 When to use Factory Pattern,
+
 Use the Factory Method pattern when
 * a class can't anticipate the class of objects it must create
 * a class wants its subclasses to specify the objects it creates
 * classes delegate responsibility to one of several helper subclasses, and you want to localize the knowledge of which helper subclass is the delegate
 
-2. Class Diagram
+## 2. Class Diagram
 
-3. Implementation with example
+## 3. Implementation with example
 
 In this example, I have used **Pizza Store Application** from Head First Design Pattern Book.
 
