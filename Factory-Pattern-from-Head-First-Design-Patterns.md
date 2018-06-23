@@ -20,15 +20,21 @@ Use the Factory Method pattern when
 * a class wants its subclasses to specify the objects it creates
 * classes delegate responsibility to one of several helper subclasses, and you want to localize the knowledge of which helper subclass is the delegate
 
+[Dependency Inversion Principle](https://ramesh-java-design-patterns.blogspot.com/2018/02/dependency-inversion-principle.html)
+```
+Depend upon abstraction, don't depend upon concrete classes.
+```
+This principle is applied with factory pattern implementation with examples.
+
 ## 2. Class Diagram
 
 ## 3. Implementation with example
 
 In this example, I have used **Pizza Store Application** from Head First Design Pattern Book.
 
-Let's create a simple Pizza Store application using Factory pattern.
+Let's create a simple Pizza Store application using the Factory pattern.
 
-Step 1 : Create abstract Pizza  class , which abstract pizza related data.
+Step 1: Create abstract Pizza class, which abstract pizza related data.
 ```java
 package headfirst.factory.pizzas;
 
