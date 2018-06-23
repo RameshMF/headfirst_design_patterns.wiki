@@ -1,10 +1,10 @@
-In this post, we will learn simple Factorn Pattern implmentation with examples from Head First Design Patterns Book.
+In this post, we will learn simple Factory Pattern implementation with examples from Head First Design Patterns Book.
 
 Table of contents
 1. Overview
 2. Class Diagram
 3. Implementation with example
-4. Coclustion (Source code on Github Repository)
+4. Conclusion (Source code on Github Repository)
 5. References
 
 ## 1. Overview
@@ -173,8 +173,8 @@ Boxing Veggie Pizza
 We ordered a Veggie Pizza
 ```
 ## 4. Conclusion
-In this post we have learned the Factory Pattern from Head First Design Patterns book.
-There is a separate post for [Factory Pattern](https://ramesh-java-design-patterns.blogspot.com/2017/12/factory-design-pattern.html) in detail with examples, advantages, real world examples.
+In this post, we have learned the Factory Pattern from Head First Design Patterns book.
+There is a separate post for [Factory Pattern](https://ramesh-java-design-patterns.blogspot.com/2017/12/factory-design-pattern.html) in detail with examples, advantages, real-world examples.
 
 All the source code for this post available on [Github Repo](https://github.com/RameshMF/headfirst_design_patterns/tree/master/src/headfirst/factory). This is eclipse project so you can import into your workspace and play with it.
 
