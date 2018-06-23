@@ -8,7 +8,7 @@ Key points about observer pattern
 1. The Observer Pattern defines a one-to-many relationship between objects.
 2. When state of one object changes , all of it's dependents are notified.
 3. Observers are loosely coupled in that the Observable knows nothing about them, other than they implement the Observer Interface.
-4. You can push or pull data from the Observable when using the pattern.
+4. Loosely coupled designs allows us to build flexible OO Systems that can handle change because they minimize the interdependency between objects.
 5. Java has several implementations of the Observer Pattern, including the general purpose java.util.Observable.
 
 [Design Principles](https://ramesh-java-design-patterns.blogspot.com/2018/01/object-oriented-design-principles.html)
