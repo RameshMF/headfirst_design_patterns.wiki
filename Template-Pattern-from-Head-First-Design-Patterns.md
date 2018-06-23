@@ -19,6 +19,15 @@ The Template Method Pattern defines the skeleton of an algorithm in an operation
 * To implement the invariant parts of an algorithm once and leave it up to subclasses to implement the behavior that can vary.
 * When common behavior among subclasses should be factored and localized in a common class to avoid code duplication. This is a good example of "refactoring to generalize" as described by Opdyke and Johnson. You first identify the differences in the existing code and then separate the differences into new operations. Finally, you replace the differing code with a template method that calls one of these new operations.
 * To control subclasses extensions. You can define a template method that calls "hook" operations at specific points, thereby permitting extensions only at those points.
+
+The Hollywood Principle
+```
+Don't call us, we will call you.
+```
+The connection between the Hollywood Principle and Template Method pattern is probably somewhat apparent: when we design with Template Method Pattern, we are telling subclasses, "don't call us, we'll call you."
+
+This connection between the Hollywood Principle and Template Method pattern explained in the example.
+
 ## 2. Class Diagram
 ## 3. Implementation with Example
 Let's implement Coffee Beverage example from Head First Design Patterns Book.
