@@ -10,8 +10,8 @@ Table of contents
 ## 1. Overview
 Facade Pattern defined
 ```
-The Facade Pattern provides a unified interface to a set of interfaces in a subsystem. Facade defines a higher-level 
-interface that makes the subsystem easier to use.
+The Facade Pattern provides a unified interface to a set of interfaces in a subsystem.
+Facade defines a higher-level interface that makes the subsystem easier to use.
 ```
 **The Principle of Least Knowledge**
 
@@ -463,7 +463,7 @@ Top-O-Line DVD Player off
 ```
 ## 4. Conclusion
 In this post, we have learned the Facade Pattern from Head First Design Patterns book.
-There is a separate post for [Factory Pattern](https://ramesh-java-design-patterns.blogspot.com/2017/12/facade-design-pattern.html) in detail with examples, advantages, real-world examples.
+There is a separate post for [Facade Pattern](https://ramesh-java-design-patterns.blogspot.com/2017/12/facade-design-pattern.html) in detail with examples, advantages, real-world examples.
 
 All the source code for this post available on [Github Repo](https://github.com/RameshMF/headfirst_design_patterns/tree/master/src/headfirst/facade). This is eclipse project so you can import into your workspace and play with it.
 
