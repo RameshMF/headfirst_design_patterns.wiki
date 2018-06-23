@@ -1,9 +1,26 @@
+In this post, we will learn simple Factorn Pattern implmentation with examples from Head First Design Patterns Book.
+Table of contents
+1. Overview
+2. Class Diagram
+3. Implementation with example
+4. Coclustion (Source code on Github Repository)
+5. References
+
+## 1. Overview
 Factory Method Pattern defined
 ```
 The Factory Method Pattern defines an interface for creating an object, but lets subclasses decide 
 which class to instantiate. Factory Method lets a class defer instantiation of subclasses.
 ```
-Class Diagram
+When to use Factory Pattern,
+Use the Factory Method pattern when
+* a class can't anticipate the class of objects it must create
+* a class wants its subclasses to specify the objects it creates
+* classes delegate responsibility to one of several helper subclasses, and you want to localize the knowledge of which helper subclass is the delegate
+
+2. Class Diagram
+
+3. Implementation with example
 
 In this example, I have used **Pizza Store Application** from Head First Design Pattern Book.
 
@@ -153,3 +170,19 @@ Cutting Veggie Pizza
 Boxing Veggie Pizza
 We ordered a Veggie Pizza
 ```
+## 4. Conclusion
+In this post we have learned the Factory Pattern from Head First Design Patterns book.
+There is a separate post for [Factory Pattern](https://ramesh-java-design-patterns.blogspot.com/2017/12/factory-design-pattern.html) in detail with examples, advantages, real world examples.
+
+All the source code for this post available on [Github Repo](https://github.com/RameshMF/headfirst_design_patterns/tree/master/src/headfirst/factory). This is eclipse project so you can import into your workspace and play with it.
+
+There more examples available on Github Repository
+[https://github.com/RameshMF/headfirst_design_patterns/tree/master/src/headfirst/factory](https://github.com/RameshMF/headfirst_design_patterns/tree/master/src/headfirst/factory)
+
+Read more about Factory Pattern on:
+https://ramesh-java-design-patterns.blogspot.com/2017/12/factory-design-pattern.html
+
+## 5. Reference
+[Head First Design Patterns: A Brain-Friendly Guide](https://www.amazon.in/Head-First-Design-Patterns-Brain-Friendly/dp/9352132777/ref=pd_bxgy_14_img_2?_encoding=UTF8&pd_rd_i=9352132777&pd_rd_r=5b9ed25f-76a0-11e8-ac1f-09e5d7c78ec7&pd_rd_w=vKk33&pd_rd_wg=fil79&pf_rd_i=desktop-dp-sims&pf_rd_m=A1VBAL9TL5WCBF&pf_rd_p=1571559551194667389&pf_rd_r=VSYH5YCGQ4TP6ZTJ5MG4&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&psc=1&refRID=VSYH5YCGQ4TP6ZTJ5MG4)
+
+https://ramesh-java-design-patterns.blogspot.com/2017/12/factory-design-pattern.html
