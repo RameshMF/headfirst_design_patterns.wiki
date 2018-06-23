@@ -28,7 +28,7 @@ Strive for loosely coupled designs between objects that interact.
 ## 3. Implementation with example
 Let's take examples from very well known Head First Design Patterns book.
 
-## Designing the Weather Station using Oberver Pattern
+### Designing the Weather Station using Oberver Pattern
 
 * WeatherData class is the "one" and "many" is the various elements that use the weather measurements.
 
