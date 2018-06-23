@@ -11,8 +11,9 @@ Table of contents
 
 Template Method Pattern defined
 ```
-The Template Method Pattern defines the skeleton of an algorithm in an operation, deferring some steps to subclasses.
- Template method lets subclasses redefine certain steps of an algorithm without changing the algorithm's structure.
+The Template Method Pattern defines the skeleton of an algorithm in an operation,
+deferring some steps to subclasses. Template method lets subclasses redefine certain 
+steps of an algorithm without changing the algorithm's structure.
 ```
 ### 1.1 When to use template method pattern
 
